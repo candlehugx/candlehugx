@@ -6,6 +6,10 @@
 
 ![Image Alt](https://media.discordapp.net/attachments/1449490278921801979/1575594237725245531/25_sin_titulo_20261126152649.png?ex=6b09d9fb&is=6b08887b&hm=19ca68a6c7219ced91110d8fe289dc7907ca6ebd5af9cb1f71f4c0d0599b7c7d&format=webp&quality=lossless&width=640&height=468)
 
-𓏵‧₊˚ ┊ waxwell yume ᛝ❤︎ selective-sharing ໒ྀི✙ ̫𓏻
+
+<img src="https://media.discordapp.net/attachments/1449490278921801979/1575597367913226350/25_sin_titulo_20261126154055.png?ex=6b09dce5&is=6b088b65&hm=b511442137d6f30d17e1afefebdd0b99b6f157b0a79cfa395d4cc4fbb0f7a28c&format=webp&quality=lossless" width="400">
+
+
+
 
 ![Image Alt](https://64.media.tumblr.com/cb2bba460602f60284a9cea623861b5d/07d1ac4120d3d951-a9/s540x810/9d4a5fed43852f69dfa6a2f3bd2ac514183b3338.gifv)
